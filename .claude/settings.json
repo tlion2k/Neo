@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Programas/miniforge3/python.exe -c \"import sounddevice as sd; print\\(sd.query_devices\\(\\)\\)\")"
+    ]
+  }
+}
