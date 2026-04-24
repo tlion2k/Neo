@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Bash(C:/Programas/miniforge3/python.exe -c \"import sounddevice as sd; print\\(sd.query_devices\\(\\)\\)\")"
+      "Bash(C:/Programas/miniforge3/python.exe -c \"import sounddevice as sd; print\\(sd.query_devices\\(\\)\\)\")",
+      "Bash(C:/Programas/miniforge3/python.exe -m pip install rich)",
+      "Bash(C:/Programas/miniforge3/python.exe c:/DISCO_D/Neo/NEOSPEAK/main.py --learnings)",
+      "Bash(C:/Programas/miniforge3/python.exe c:/DISCO_D/Neo/NEOSPEAK/main.py --sessions)",
+      "Read(//c/DISCO_D/Neo/**)",
+      "Bash(python devices.py)"
     ]
   }
 }
